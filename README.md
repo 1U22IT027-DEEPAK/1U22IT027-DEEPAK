@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Deepak 👋
 
-<!--
-**1U22IT027-DEEPAK/1U22IT027-DEEPAK** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a developer from Chennai, India, working with **React, JavaScript, and .NET**. I'm building my freelance practice — helping small businesses get clean websites, dashboards, and social media designs.
 
-Here are some ideas to get you started:
+## What I do
+- 🌐 Business websites and landing pages (React)
+- 📊 Dashboards and admin panels (React + .NET APIs)
+- 🎨 Social media posters and short-form video edits for local businesses
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently
+- 🔭 Building portfolio projects and taking on my first freelance clients
+- 🌱 Learning full-stack development with ASP.NET Core and React
+- 💬 Ask me about React, JavaScript, or getting a small business online
+
+## Tech I use
+React · JavaScript · HTML · CSS · C# · ASP.NET Core · SQL Server · Git & GitHub
+
+## Let's connect
+Open to freelance projects and collaborations. The fastest way to reach me is through my GitHub profile.
